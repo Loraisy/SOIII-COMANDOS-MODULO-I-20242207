@@ -1,0 +1,45 @@
+Practica 1: Instalacion del Sistema Operativo (Fedora Server)
+sudo -i
+dnf install @workstation-product-environment -y
+systemctl set-default graphical.target
+reboot
+
+Practica 3: Gestion de Usuario y grupos
+sudo '-i
+useradd loraisy
+passwd
+usermod -aG wheel loraisy
+groups loraisy
+groupadd guest
+useradd invitado
+passwd
+usermod -aG guest invitado
+ls
+userdel -r invitado
+groupdel guest
+groups loraisy 
+
+Practica 4: Gestion de Permisos de archivos
+pwd
+mkdir materia 
+ls
+cd materia 
+touch estudiante.txt
+ls
+vi estudiante.txt
+ls -i
+ls -l
+chmod 700 estudiante.txt
+ls -l
+chmod 070 estudiante.txt
+ls -l
+cd ..
+mkdir materia2
+cp materia/estudiante.txt materia2
+pwd
+chmod 600 estudiante.txt
+cd ..
+cp materia/estudiante.txt materia2
+ls materia2
+rm -rf materia
+ls
